@@ -46,6 +46,15 @@ Paddles work, but you have to press fire to establish player 1.
 
 For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB. I have only tested a PS4 controller so far. SNES and Sega Genesis ROMS can run, but they will have some lag.
 
+With the 7800+, the 2-button controller and console buttons are mapped the same way as on the Sega Master System. 
+
+For NES, the mappings are as follows:
+7800+ console Pause = NES controller Start
+7800+ console Select = NES controller Select
+7800+ console Reset = NES console Reset
+
+You can also use third-party controllers to properly map all the controller buttons for NES/SNES/Genesis.
+
 Only these RetroArch emulation cores are currently supported;
 
 - For NES: **fceumm_libretro.so**
