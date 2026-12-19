@@ -44,7 +44,7 @@ Paddles work, but you have to press fire to establish player 1.
 
 **UPDATE From dsixda:**
 
-For Atari 7800+ firmware 2.0.1.7, A new patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB. I have only tested a PS4 controller so far. SNES and Sega Genesis ROMS can run, but they will have some lag.
+For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB. I have only tested a PS4 controller so far. SNES and Sega Genesis ROMS can run, but they will have some lag.
 
 Only these RetroArch emulation cores are currently supported;
 
