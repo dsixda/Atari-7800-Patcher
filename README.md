@@ -44,11 +44,13 @@ Paddles work, but you have to press fire to establish player 1.
 
 **UPDATE From dsixda:**
 
-For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB.  SNES and Sega Genesis ROMS can run, but they will have some lag. 
+For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, with third party controller support via USB.  
+
+SNES and Sega Genesis ROMS can run, but they will have some lag. 
 
 I have only tested a CX78+ wireless gamepad and PS4 DualShock 4 controller so far.
 
-With the 7800+, the 2-button controller and console buttons are mapped the same way as on the Sega Master System. 
+The 2-button CX78+ wireless controller and 7800+ Pause/Reset console buttons have been mapped the same way as on the Sega Master System. 
 
 For NES, the mappings are as follows:
 
