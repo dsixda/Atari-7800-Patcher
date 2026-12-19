@@ -44,9 +44,9 @@ Paddles work, but you have to press fire to establish player 1.
 
 **UPDATE From dsixda:**
 
-For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, with third party controller support via USB.  
+For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System (as long as you download and provide the RetroArch cores), with third party controller support via USB.  An Atari 2600/7800 cartridge dumper is also included.
 
-SNES and Sega Genesis ROMS can run, but they will have some lag. 
+It is possible to run SNES and Sega Genesis ROMS with this firmware, but they will have some lag. 
 
 I have only tested a CX78+ wireless gamepad and PS4 DualShock 4 controller so far.
 
@@ -66,7 +66,7 @@ Only these RetroArch emulation cores are currently supported;
 - For Sega Master System and Genesis (the latter is slow) - **genesis_plus_gx_libretro.so**
 - For Super Nintendo (very slow) - **snes9x2002_libretro.so**
 
-Instructions for the patch:
+**Instructions for the patch:**
 
 (1) Download the above cores here:  **https://buildbot.libretro.com/nightly/linux/armhf/latest/**
 
@@ -81,4 +81,5 @@ With 2 cores (NES and Sega): **python3 patch_atari_usb_menu_retro.py Atari_Firmw
 Without cores (Atari games only): **python3 patch_atari_usb_menu_retro.py Atari_Firmware.img new.img**
 
 
-Atari 2600/7800 cartridge dumper is also supported.
+ (3) Rename new.img to Atari_Firmware.img and run the updater .EXE file in Windows.
+ 
