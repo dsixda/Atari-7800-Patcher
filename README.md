@@ -49,8 +49,8 @@ For Atari 7800+ firmware 2.0.1.7, A new patcher script "patch_atari_usb_menu_ret
 Only these RetroArch emulation cores are currently supported;
 
 - For NES: **fceumm_libretro.so**
-- For Sega Master System and Genesis - **genesis_plus_gx_libretro.so**
-- For Super Nintendo - **snes9x2002_libretro.so**
+- For Sega Master System and Genesis (the latter is slow) - **genesis_plus_gx_libretro.so**
+- For Super Nintendo (very slow) - **snes9x2002_libretro.so**
 
 Download the above cores here:  **https://buildbot.libretro.com/nightly/linux/armhf/latest/**
 
