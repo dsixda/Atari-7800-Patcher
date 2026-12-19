@@ -37,3 +37,33 @@ For boxart the images need to be in the rom directory/images. .jpg and .png are 
 Paddles work, but you have to press fire to establish player 1. 
 
 *Claude was used to help create this script. I tested over 30 different firmware revisions and settled on this one. 
+
+
+
+============================================
+
+**UPDATE From dsixda:**
+
+A new 7800+ script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB. I have only tested a PS4 controller so far.
+SNES and Sega Genesis ROMS can run, but they will have some lag.
+
+Only these RetroArch emulation cores are currently supported;
+
+- For NES: **fceumm_libretro.so**
+- For Sega Master System and Genesis - **genesis_plus_gx_libretro.so**
+- For Super Nintendo - **snes9x2002_libretro.so**
+
+Download the above cores here:  **https://buildbot.libretro.com/nightly/linux/armhf/latest/**
+
+To patch the firmware, run:
+
+   python3 patch_atari_usb_menu_retro.py Atari_Firmware.img <fceumm_libretro.so> <genesis_plus_gx_libretro.so> <snes9x2002_libretro.so> new.img
+
+Examples:
+
+With 2 cores (NES and Sega): **python3 patch_atari_usb_menu_retro.py Atari_Firmware.img fceumm_libretro.so genesis_plus_gx_libretro.so new.img**
+
+Without cores (Atari games only): **python3 patch_atari_usb_menu_retro.py Atari_Firmware.img new.img**
+
+
+Atari 2600/7800 cartridge dumper is also supported.
