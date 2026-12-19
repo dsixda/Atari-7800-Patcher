@@ -44,14 +44,17 @@ Paddles work, but you have to press fire to establish player 1.
 
 **UPDATE From dsixda:**
 
-For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB. I have only tested a PS4 controller so far. SNES and Sega Genesis ROMS can run, but they will have some lag.
+For all 3 Atari 2600+/7800+ systems on firmware 2.0.1.7, a new universal patcher script "patch_atari_usb_menu_retro.py" can now run ROMs for NES and Sega Master System, along with third party controller support via USB.  SNES and Sega Genesis ROMS can run, but they will have some lag. 
+
+I have only tested a CX78+ wireless gamepad and PS4 DualShock 4 controller so far.
 
 With the 7800+, the 2-button controller and console buttons are mapped the same way as on the Sega Master System. 
 
 For NES, the mappings are as follows:
-7800+ console Pause = NES controller Start
-7800+ console Select = NES controller Select
-7800+ console Reset = NES console Reset
+
+- 7800+ console Pause = NES controller Start
+- 7800+ console Select = NES controller Select
+- 7800+ console Reset = NES console Reset
 
 You can also use third-party controllers to properly map all the controller buttons for NES/SNES/Genesis.
 
@@ -61,9 +64,11 @@ Only these RetroArch emulation cores are currently supported;
 - For Sega Master System and Genesis (the latter is slow) - **genesis_plus_gx_libretro.so**
 - For Super Nintendo (very slow) - **snes9x2002_libretro.so**
 
-Download the above cores here:  **https://buildbot.libretro.com/nightly/linux/armhf/latest/**
+Instructions for the patch:
 
-To patch the firmware, run:
+(1) Download the above cores here:  **https://buildbot.libretro.com/nightly/linux/armhf/latest/**
+
+(2) To patch the firmware, run:
 
    python3 patch_atari_usb_menu_retro.py Atari_Firmware.img <fceumm_libretro.so> <genesis_plus_gx_libretro.so> <snes9x2002_libretro.so> new.img
 
